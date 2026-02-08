@@ -1,0 +1,45 @@
+# Виртуальные окружения
+.venv/
+venv/
+env/
+ENV/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Кэш от IDE и редакторов
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Логи и временные файлы
+logs/
+*.log
+tmp/
+temp/
+
+# Распространённые файлы редакторов
+Thumbs.db
+Desktop.ini
+
+# PyInstaller
+dist/
+build/
+*.spec
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Активированное окружение в Windows
+Scripts/
+
+# Файлы, создаваемые системой
+ehthumbs_vista.db
